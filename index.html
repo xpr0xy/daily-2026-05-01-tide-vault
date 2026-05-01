@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#11120f" />
+    <title>Tide Vault — Hydraulic Memory Study</title>
+  </head>
+  <body>
+    <div id="app">
+      <main class="shell" aria-label="Tide Vault hydraulic memory simulation">
+        <section class="stage" aria-label="Interactive estuary vault field">
+          <canvas id="scene" aria-label="3D hydraulic sediment memory visualization"></canvas>
+          <canvas id="fallback" class="fallback-canvas" aria-hidden="true"></canvas>
+          <div class="readout" aria-live="polite">
+            <span class="led" aria-hidden="true"></span>
+            <span id="statusText">initializing estuary memory</span>
+          </div>
+        </section>
+        <aside class="panel" aria-label="Simulation controls">
+          <div class="identity">
+            <p class="eyebrow">daily build · 2026-05-01</p>
+            <h1>Tide Vault</h1>
+            <p class="summary">A muted hydraulic memory chamber: tides push through silt gates, sediment records flow, and the vault erodes its own future channels.</p>
+          </div>
+
+          <div class="metrics" aria-label="Live simulation metrics">
+            <div><span id="energyMetric">0.00</span><small>flow energy</small></div>
+            <div><span id="siltMetric">0.00</span><small>silt load</small></div>
+            <div><span id="memoryMetric">0.00</span><small>channel memory</small></div>
+          </div>
+
+          <form class="controls" aria-label="Mutate simulation state">
+            <label>
+              <span class="control-head"><span>Tide pressure</span><output id="pressureValue" for="pressure">1.05</output></span>
+              <input id="pressure" type="range" min="0.35" max="1.8" value="1.05" step="0.01" />
+            </label>
+            <label>
+              <span class="control-head"><span>Silt viscosity</span><output id="viscosityValue" for="viscosity">0.62</output></span>
+              <input id="viscosity" type="range" min="0.18" max="1.2" value="0.62" step="0.01" />
+            </label>
+            <label>
+              <span class="control-head"><span>Gate memory</span><output id="memoryValue" for="memory">0.42</output></span>
+              <input id="memory" type="range" min="0.08" max="0.9" value="0.42" step="0.01" />
+            </label>
+            <div class="actions">
+              <button id="pulseBtn" type="button">Release pulse</button>
+              <button id="resetBtn" type="button">Reseed silt</button>
+            </div>
+          </form>
+
+          <div class="notes" aria-label="System description">
+            <p><strong>Systems:</strong> shallow-water propagation, reactive tide gates, sediment feedback memory.</p>
+            <p>Keyboard: <kbd>Space</kbd> pulse, <kbd>R</kbd> reseed, <kbd>1–3</kbd> focus controls.</p>
+          </div>
+        </aside>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

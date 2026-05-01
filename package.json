@@ -1,0 +1,17 @@
+{
+  "name": "daily-2026-05-01-tide-vault",
+  "version": "1.0.0",
+  "description": "Tide Vault — hydraulic memory simulation in Three.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@vitejs/plugin-basic-ssl": "latest",
+    "three": "^0.176.0",
+    "vite": "^6.0.0"
+  },
+  "devDependencies": {}
+}
